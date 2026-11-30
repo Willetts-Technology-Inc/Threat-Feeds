@@ -11,3 +11,5 @@ resources.cambiumtds.com
 joinmyquiz.com
 iowacivicsprep.com
 ixl.com
+api.ixl.com
+www.ixl.com
