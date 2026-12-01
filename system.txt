@@ -24,3 +24,4 @@ ithelpdeskhelpers.com
 *.willettstech.com
 vivantcntr.com
 owncloud.com
+faxmadesimple.com
