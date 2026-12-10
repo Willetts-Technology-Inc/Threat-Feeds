@@ -12,3 +12,4 @@ fox10phoenix.com
 qmportal.azahcccs.gov
 *.connecteam.com
 *.paylocity.com
+ooshirts.com/
