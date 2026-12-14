@@ -35,4 +35,4 @@ shibboleth2.asu.edu
 tutor.digit.asu.edu
 asuorchard.asu.edu
 asu-000.customer.42lines.net/api/lti/v13/7f8bfaf372b4a6ab809dbaa8276272c/initiation
-
+www-awa.aleks.com/alekscgi/x/Isl.exe/1o_u-IgNsISBYKrUFBhiUGw3zYzpGK_kt6bb_d_zqCmsLjhrIIl59wuj-vdka9KV-bFEd1SZR53lzYm2YfhLdHbGTbF0R?1oBw7QYjlbavbSPXtx-YCjsh_7mMmrq#registration
